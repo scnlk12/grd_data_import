@@ -1,0 +1,6 @@
+.idea
+venv
+log/*
+data/*
+temp/*
+*.sql

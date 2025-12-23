@@ -1,0 +1,10 @@
+# 日志配置
+log_config:
+  log_dir: "log"  # 日志目录
+  reserve_days: 7  # 日志保留天数
+  log_level: "info"  # 默认最低的日志级别，debug、info、warning、error、fatal。低于该级别的日志不会输出。
+  write_to_console: true  # 是否将日志回显到控制台
+  write_to_file: true  # 是否将日志写入文件
+  file_format: "${year}-${month}-${day}.log"  # 日志命名
+  log_format: "${year}-${month}-${day} ${hour}:${minute}:${second}.${microsecond} - [${log_level}] - ${file_path}@${code_line} - ${message}"  # 日志输出格式
+  log_refresh_seconds: 0.1  # 日志写入间隔，因为IO操作比较耗时，所以设计上日志是间隔一段时间统一写入
